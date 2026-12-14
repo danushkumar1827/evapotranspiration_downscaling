@@ -4,6 +4,7 @@
   "name": "Evapotranspiration downscaling: Random Forest downscaling of WaPOR v3 ETa from 300 m to 30 m using Landsat 8/9",
   "description": "Python workflow that downscales monthly actual evapotranspiration (ETa) from FAO WaPOR v3 Level 1 (300 m) to 30 m with a Random Forest model trained on Landsat 8/9 spectral indices and land surface temperature, validated with a spatial block split and cross-validated against WaPOR v3 Level 3 (20 m). Example: Mwea Irrigation Scheme, Kenya, October 2018.",
   "version": "1.0.0",
+  "identifier": "https://doi.org/10.5281/zenodo.25190734",
   "dateCreated": "2026-12-14",
   "datePublished": "2026-12-14",
   "license": "https://spdx.org/licenses/MIT",

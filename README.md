@@ -1,5 +1,6 @@
 # Downscaling WaPOR Evapotranspiration to 30 m with Random Forest
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25190734.svg)](https://doi.org/10.5281/zenodo.25190734)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 This repository downscales monthly actual evapotranspiration (ETa) from **FAO WaPOR v3 Level 1 (300 m)** to **30 m** using a Random Forest regression model trained on Landsat 8/9 spectral indices and land surface temperature. The 30 m prediction is then checked against the independent **WaPOR v3 Level 3 (20 m)** product.
@@ -181,9 +182,10 @@ WaPOR data are © FAO and reused under the [FAO Statistical Database Terms of Us
 
 Please cite this software using the metadata in [`CITATION.cff`](CITATION.cff). GitHub also shows a **"Cite this repository"** button in the sidebar.
 
-> Raghu, D. (2026). *Evapotranspiration downscaling: Random Forest downscaling of WaPOR v3 ETa from 300 m to 30 m using Landsat 8/9* (Version 1.0.0) [Software]. https://github.com/danushkumar1827/evapotranspiration_downscaling
+> Raghu, D. (2026). *Evapotranspiration downscaling: Random Forest downscaling of WaPOR v3 ETa from 300 m to 30 m using Landsat 8/9* (Version 1.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25190734
 
-<!-- After the Zenodo release, add the DOI here: https://doi.org/10.5281/zenodo.XXXXXXX -->
+Source code: https://github.com/danushkumar1827/evapotranspiration_downscaling  
+Archived version (v1.0.0): [10.5281/zenodo.25190734](https://doi.org/10.5281/zenodo.25190734)
 
 ---
 
@@ -195,6 +197,8 @@ Please cite this software using the metadata in [`CITATION.cff`](CITATION.cff). 
 | `CITATION.cff` | Citation metadata (read by GitHub and Zenodo) |
 | `codemeta.json` | Machine-readable software metadata (CodeMeta 3.0) |
 | `.zenodo.json` | Metadata used by Zenodo to mint a DOI for each GitHub release |
+
+Persistent identifier: DOI [10.5281/zenodo.25190734](https://doi.org/10.5281/zenodo.25190734) (archived on Zenodo)
 
 ---
 

@@ -17,6 +17,11 @@ authors:
     orcid: "https://orcid.org/0009-0004-4891-7165"
     affiliation: "Faculty of Geo-Information Science and Earth Observation (ITC), University of Twente"
 version: 1.0.0
+doi: 10.5281/zenodo.25190734
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25190734
+    description: "Zenodo archive of version 1.0.0"
 date-released: "2026-12-14"
 license: MIT
 repository-code: "https://github.com/danushkumar1827/evapotranspiration_downscaling"
