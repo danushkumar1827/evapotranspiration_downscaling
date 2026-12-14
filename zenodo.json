@@ -1,0 +1,38 @@
+{
+  "title": "Evapotranspiration downscaling: Random Forest downscaling of WaPOR v3 ETa from 300 m to 30 m using Landsat 8/9",
+  "upload_type": "software",
+  "description": "<p>Python workflow that downscales monthly actual evapotranspiration (ETa) from FAO WaPOR v3 Level 1 (300 m) to 30 m. A Random Forest regression model is trained on Landsat 8/9 spectral indices (NDVI, EVI, SAVI, NDWI, NDMI) and land surface temperature aggregated to 300 m, with a spatial block split for validation and testing. The 30 m prediction is cross-validated against WaPOR v3 Level 3 (20 m). Worked example: Mwea Irrigation Scheme, Kenya, October 2018.</p><p>Developed as an MSc course assignment at ITC, University of Twente.</p>",
+  "creators": [
+    {
+      "name": "Raghu, Danush",
+      "affiliation": "Faculty of Geo-Information Science and Earth Observation (ITC), University of Twente",
+      "orcid": "0009-0004-4891-7165"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "version": "1.0.0",
+  "language": "eng",
+  "keywords": [
+    "evapotranspiration",
+    "downscaling",
+    "random forest",
+    "WaPOR",
+    "Landsat",
+    "remote sensing",
+    "irrigation",
+    "Google Earth Engine",
+    "Mwea",
+    "Kenya"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/danushkumar1827/evapotranspiration_downscaling",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ],
+  "references": [
+    "FAO. 2023. WaPOR V3 Database Methodology. Remote Sensing for Water Productivity Technical Report: Methodology Series. Rome, FAO. https://www.fao.org/3/cc6964en/cc6964en.pdf"
+  ]
+}
